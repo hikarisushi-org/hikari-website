@@ -1,6 +1,14 @@
 {
   "reviews": [
     {
+      "author": "Brian",
+      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUp38DZZxMUIIbhKCPCXwRD4XWMUUE1Hdj3M_Qk3eqMhnKI0Lljsg=s120-c-rp-mo-ba12-br100",
+      "rating": 5,
+      "text": "The lunch special at Hikari Sushi is a steal, and there\u2019s no way you\u2019re leaving hungry. This place is great. The staff is super friendly, and the food is fantastic. They do the classic rolls really well, and the more creative ones are just as good. Highly recommend!",
+      "relativeTime": "",
+      "publishTime": "2026-12-19T01:16:07.530679Z"
+    },
+    {
       "author": "Victoria Cline",
       "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWOQ-IUALzkYFxzmwJnOiiY5cDZ1XvKaWwl9LgPjV1UoDDGXrBF4g=s120-c-rp-mo-br100",
       "rating": 5,
@@ -1722,5 +1730,5 @@
     }
   ],
   "rating": 5,
-  "totalReviews": 240
+  "totalReviews": 241
 }
