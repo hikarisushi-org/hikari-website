@@ -1,6 +1,14 @@
 {
   "reviews": [
     {
+      "author": "Brianna Bowles",
+      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVmlMN8P065cEoYD8d5q0NT6LRUjo-5VhklXwlPqhFBDVn_iXrl5w=s120-c-rp-mo-ba12-br100",
+      "rating": 5,
+      "text": "First, I rarely write reviews but this place deserves it. We came because our go-to sushi place was closed and this place had only 5 star reviews. I was skeptical but it\u2019s our new favorite! The firefly and mango citrus are now our favorite rolls of all time. A delicious fresh dinner for a very affordable price! We will definitely be back. With friends.",
+      "relativeTime": "",
+      "publishTime": "2026-12-22T02:08:49.735563Z"
+    },
+    {
       "author": "Brian",
       "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUp38DZZxMUIIbhKCPCXwRD4XWMUUE1Hdj3M_Qk3eqMhnKI0Lljsg=s120-c-rp-mo-ba12-br100",
       "rating": 5,
@@ -1730,5 +1738,5 @@
     }
   ],
   "rating": 5,
-  "totalReviews": 241
+  "totalReviews": 242
 }
